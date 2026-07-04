@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku Puzzle Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="top-panel">
+      <div>
+        <p class="eyebrow">Puzzle Studio</p>
+        <h1>Sudoku Generator</h1>
+      </div>
+
+      <div class="stats" aria-label="Game statistics">
+        <div>
+          <span>Mistakes</span>
+          <strong id="mistakeCount">0</strong>
+        </div>
+        <div>
+          <span>Timer</span>
+          <strong id="timer">00:00</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-layout">
+      <div class="board-wrap">
+        <div id="message" class="message" role="status">Choose a square and start solving.</div>
+        <div id="board" class="sudoku-board" aria-label="Sudoku board"></div>
+      </div>
+
+      <aside class="controls" aria-label="Sudoku controls">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+          <option value="expert">Expert</option>
+        </select>
+
+        <div class="button-row">
+          <button id="newGameBtn" type="button">New Puzzle</button>
+          <button id="checkBtn" type="button" class="secondary">Check</button>
+        </div>
+
+        <button id="solveBtn" type="button" class="ghost">Show Solution</button>
+
+        <div class="number-pad" aria-label="Number pad">
+          <button type="button" data-number="1">1</button>
+          <button type="button" data-number="2">2</button>
+          <button type="button" data-number="3">3</button>
+          <button type="button" data-number="4">4</button>
+          <button type="button" data-number="5">5</button>
+          <button type="button" data-number="6">6</button>
+          <button type="button" data-number="7">7</button>
+          <button type="button" data-number="8">8</button>
+          <button type="button" data-number="9">9</button>
+          <button type="button" data-number="0" class="erase">Erase</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
